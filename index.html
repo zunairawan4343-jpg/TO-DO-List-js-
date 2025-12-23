@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" src="app.js"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-start bg-gradient-to-br from-indigo-500 to-[#ffd89e]">
+
+  <nav class="bg-black w-full h-[60px] flex items-center justify-center">
+    <h1 class="font-semibold text-3xl text-white">TO-DO LIST</h1>
+  </nav>
+
+  <div class="flex justify-center w-full mt-6 px-4">
+    <div
+      class="w-full max-w-md bg-gradient-to-br from-[#2b2626] to-[#1f1b1b] border-2 border-blue-600 rounded-2xl p-6 text-white shadow-xl">
+
+      <h1 class="text-3xl font-semibold text-center mb-6">To Do List</h1>
+
+      <div class="flex gap-3 mb-6 flex-col sm:flex-row">
+        <input type="text" class="flex-1 px-4 py-2 rounded-md text-black outline-none" id="inp-field">
+        <button class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-md font-medium w-full sm:w-auto"
+          id="add-btn">Add</button>
+      </div>
+
+      <h2 class="text-lg font-medium text-center mb-4" id="task-lst">Task List</h2>
+
+      <div class="task-box">
+
+
+
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-3 mt-6 text-sm text-center">
+        <div class="border-t border-blue-600 pt-4" id="com-btn">Completed:</div>
+        <div class="pt-4">|</div>
+        <div class="pt-4" id="uncom-btn">Uncompleted:</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
